@@ -19,3 +19,6 @@ El objetivo era montar una pequeña aplicación para gestionar solicitudes. Ten�
 -Subabase (base de datos postgreSQL)
 -CSS
 
+# Enlace al video 
+
+https://everisgroup-my.sharepoint.com/:v:/g/personal/aleonvil_emeal_nttdata_com/IQAYvY-_Hx8sRIVNLPYq4whOAVUeX8cO8lgByIKJ8WVuxgo?e=sdXcr1
